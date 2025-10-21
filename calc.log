@@ -1,0 +1,32 @@
+2025-10-21 16:40:13,598 - INFO - Program rekap presensi dimulai.
+2025-10-21 16:40:13,606 - INFO - Folder 'data' sudah dipastikan ada.
+2025-10-21 16:40:13,606 - ERROR - Gagal menulis presensi.csv: dict contains fields not in fieldnames: 'tidak hadir_uts'
+2025-10-21 16:40:13,606 - INFO - Sukses memproses CSV dan menulis ringkasan.json.
+2025-10-21 16:42:01,565 - INFO - Program rekap presensi dimulai.
+2025-10-21 16:42:01,565 - INFO - Folder 'data' sudah dipastikan ada.
+2025-10-21 16:42:01,565 - ERROR - Gagal menulis presensi.csv: dict contains fields not in fieldnames: 'tidak hadir_uts'
+2025-10-21 16:42:01,574 - INFO - Sukses memproses CSV dan menulis ringkasan.json.
+2025-10-21 17:09:35,076 - INFO - Program rekap presensi dimulai.
+2025-10-21 17:09:35,076 - INFO - Folder 'data' sudah dipastikan ada.
+2025-10-21 17:09:35,076 - ERROR - Gagal menulis presensi.csv: dict contains fields not in fieldnames: 'tidak hadir_uts'
+2025-10-21 17:09:35,079 - INFO - Sukses memproses CSV dan menulis ringkasan.json.
+2025-10-21 17:59:19,471 - INFO - Program rekap presensi dimulai.
+2025-10-21 17:59:19,471 - INFO - Folder 'data' sudah dipastikan ada.
+2025-10-21 17:59:19,473 - ERROR - Gagal menulis presensi.csv: dict contains fields not in fieldnames: 'tidak hadir_uts'
+2025-10-21 17:59:19,475 - INFO - Sukses memproses CSV dan menulis ringkasan.json.
+2025-10-21 18:01:14,986 - INFO - Program rekap presensi dimulai.
+2025-10-21 18:01:14,986 - INFO - Folder 'data' sudah dipastikan ada.
+2025-10-21 18:01:14,987 - INFO - Sukses menulis file presensi.csv.
+2025-10-21 18:01:14,990 - INFO - Sukses memproses CSV dan menulis ringkasan.json.
+2025-10-21 18:04:14,840 - INFO - Program rekap presensi dimulai.
+2025-10-21 18:04:14,840 - INFO - Folder 'data' sudah dipastikan ada.
+2025-10-21 18:04:14,842 - INFO - Sukses menulis file presensi.csv.
+2025-10-21 18:04:14,845 - INFO - Sukses memproses CSV dan menulis ringkasan.json.
+2025-10-21 18:07:39,432 - INFO - Program rekap presensi dimulai.
+2025-10-21 18:07:39,433 - INFO - Folder 'data' sudah dipastikan ada.
+2025-10-21 18:07:39,434 - INFO - Sukses menulis file presensi.csv.
+2025-10-21 18:07:39,434 - INFO - Sukses memproses CSV dan menulis ringkasan.json.
+2025-10-21 18:09:15,808 - INFO - Program rekap presensi dimulai.
+2025-10-21 18:09:15,808 - INFO - Folder 'data' sudah dipastikan ada.
+2025-10-21 18:09:15,817 - INFO - Sukses menulis file presensi.csv.
+2025-10-21 18:09:15,819 - INFO - Sukses memproses CSV dan menulis ringkasan.json.
